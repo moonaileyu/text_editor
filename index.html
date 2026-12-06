@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Текстовий редактор</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Текстовий редактор</h1>
+
+        <div class="toolbar" id="toolbar">
+            <button type="button" data-action="bold">B</button>
+            <button type="button" data-action="italic">I</button>
+            <button type="button" data-action="underline">U</button>
+            <button type="button" data-action="upper">АА</button>
+            <button type="button" data-action="lower">аа</button>
+
+            <select id="fontSelect">
+                <option value="Montserrat">Montserrat</option>
+                <option value="Arial">Arial</option>
+                <option value="Georgia">Georgia</option>
+                <option value="Verdana">Verdana</option>
+            </select>
+
+            <select id="sizeSelect">
+                <option value="14">14 px</option>
+                <option value="16" selected>16 px</option>
+                <option value="18">18 px</option>
+                <option value="22">22 px</option>
+                <option value="26">26 px</option>
+            </select>
+
+            <input type="color" id="colorPicker" value="#287f7a" title="Колір тексту">
+        </div>
+
+        <div class="editor" id="editor" contenteditable="true">Мій текст</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
